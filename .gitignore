@@ -20,3 +20,20 @@ wandb/
 lightning_logs/
 checkpoints/
 params/
+
+# --- Large artifacts (keep out of Git) ---
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+runs/
+logs/
+outputs/
+wandb/
+lightning_logs/
+checkpoints/
+params/
