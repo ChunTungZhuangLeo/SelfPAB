@@ -1,27 +1,5 @@
-# Python
 __pycache__/
 *.pyc
-
-# Checkpoints / weights / large bundles
-*.ckpt
-*.pt
-*.pth
-*.bin
-*.onnx
-*.tar
-*.tar.gz
-*.zip
-
-# Typical training outputs
-runs/
-logs/
-outputs/
-wandb/
-lightning_logs/
-checkpoints/
-params/
-
-# --- Large artifacts (keep out of Git) ---
 *.ckpt
 *.pt
 *.pth
@@ -37,20 +15,5 @@ wandb/
 lightning_logs/
 checkpoints/
 params/
-
-# Keep large artifacts out of Git
-*.ckpt
-*.pt
-*.pth
-*.bin
-*.onnx
-*.tar
-*.tar.gz
-*.zip
-runs/
-logs/
-outputs/
-wandb/
-lightning_logs/
-checkpoints/
-params/
+*.ipynb_checkpoints/
+data/
